@@ -1,7 +1,7 @@
 {
  "version": 1,
  "base": "https://raw.githubusercontent.com/brmo-challage-2026/car-images/main/",
- "count": 112,
+ "count": 110,
  "cars": {
   "byd_atto_3": {
    "make": "BYD",
@@ -41,22 +41,22 @@
    "model": "Seal",
    "file": "cars/byd_seal.webp",
    "width": 990,
-   "height": 640,
-   "bytes": 77538,
-   "author": "Mateusmatsuda",
+   "height": 395,
+   "bytes": 50104,
+   "author": "Evnerd",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:BYD_SEAL_20241013.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_2023010701.jpg"
   },
   "byd_sealion_6": {
    "make": "BYD",
    "model": "Sealion 6",
    "file": "cars/byd_sealion_6.webp",
-   "width": 783,
-   "height": 646,
-   "bytes": 94180,
-   "author": "Raf24~commonswiki",
-   "license": "CC BY 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:BYD_SEAL_U,_Warsaw_(front).jpg"
+   "width": 990,
+   "height": 495,
+   "bytes": 98546,
+   "author": "Alexander Migl",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BYD_Seal_U_DM-i_DSC_9307.jpg"
   },
   "ford_everest": {
    "make": "Ford",
@@ -184,11 +184,11 @@
    "model": "CR-V",
    "file": "cars/honda_cr_v.webp",
    "width": 990,
-   "height": 525,
-   "bytes": 64108,
-   "author": "MercurySable99",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_CR-V_EX-L_AWD,_front_right,_11-13-2022.jpg"
+   "height": 501,
+   "bytes": 67686,
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg"
   },
   "honda_city": {
    "make": "Honda",
@@ -382,11 +382,11 @@
    "model": "Carnival",
    "file": "cars/kia_carnival.webp",
    "width": 990,
-   "height": 612,
-   "bytes": 71298,
-   "author": "SsmIntrigue",
+   "height": 497,
+   "bytes": 78250,
+   "author": "Damian B Oh",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LXS,_Front_Left,_05-24-2021.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_KA4_PE_Snow_White_Pearl_(17).jpg"
   },
   "kia_k3": {
    "make": "Kia",
@@ -437,11 +437,11 @@
    "model": "Soluto",
    "file": "cars/kia_soluto.webp",
    "width": 990,
-   "height": 406,
-   "bytes": 85946,
-   "author": "RL GNZLZ",
-   "license": "CC BY-SA 2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Kia_Soluto_1.4_EX_2025_(cropped).jpg"
+   "height": 596,
+   "bytes": 76168,
+   "author": "Navigator84",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kia_Pegas_01_China_2018-03-12.jpg"
   },
   "kia_sonet": {
    "make": "Kia",
@@ -492,11 +492,11 @@
    "model": "HS",
    "file": "cars/mg_hs.webp",
    "width": 990,
-   "height": 534,
-   "bytes": 77412,
-   "author": "Alexander-93",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:MG_HS_PHEV_(second_generation)_Auto_Zuerich_2024_DSC_6110.jpg"
+   "height": 488,
+   "bytes": 68562,
+   "author": "AutoMotoVlog",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2025_MG_HS_Exclusive_(Poland)_front_view.png"
   },
   "mg_mg_zs": {
    "make": "MG",
@@ -734,11 +734,11 @@
    "model": "Jaecoo J7",
    "file": "cars/omoda_jaecoo_jaecoo_j7.webp",
    "width": 990,
-   "height": 566,
-   "bytes": 66582,
+   "height": 619,
+   "bytes": 92090,
    "author": "Calreyn88",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7_2.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7_3.jpg"
   },
   "omoda_jaecoo_omoda_c5": {
    "make": "Omoda & Jaecoo",
@@ -965,11 +965,11 @@
    "model": "Land Cruiser",
    "file": "cars/toyota_land_cruiser.webp",
    "width": 990,
-   "height": 517,
-   "bytes": 69594,
-   "author": "Autosdeprimera",
-   "license": "CC BY 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png"
+   "height": 488,
+   "bytes": 72468,
+   "author": "LuvsMG481",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_J300_VX_front.jpg"
   },
   "toyota_land_cruiser_prado": {
    "make": "Toyota",
@@ -1048,17 +1048,6 @@
    "license": "CC BY 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:2020_VinFast_Fadil_front_view_(Vietnam).png"
   },
-  "vinfast_herio_green": {
-   "make": "VinFast",
-   "model": "Herio Green",
-   "file": "cars/vinfast_herio_green.webp",
-   "width": 990,
-   "height": 571,
-   "bytes": 114114,
-   "author": "Ethan Llamas",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_5_in_Vinfast_Blue,_front_left.jpg"
-  },
   "vinfast_limo_green": {
    "make": "VinFast",
    "model": "Limo Green",
@@ -1075,11 +1064,11 @@
    "model": "Lux A2.0",
    "file": "cars/vinfast_lux_a2_0.webp",
    "width": 990,
-   "height": 517,
-   "bytes": 93802,
-   "author": "Thesupermat",
+   "height": 500,
+   "bytes": 87332,
+   "author": "Alexander Migl",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:VinFast_LUX_A2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_007.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Vinfast_Lux_A_2.0,_Paris_Motor_Show_2018,_IMG_0674.jpg"
   },
   "vinfast_lux_sa2_0": {
    "make": "VinFast",
@@ -1092,27 +1081,16 @@
    "license": "CC BY-SA 4.0",
    "source": "https://commons.wikimedia.org/wiki/File:VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg"
   },
-  "vinfast_minio_green": {
-   "make": "VinFast",
-   "model": "Minio Green",
-   "file": "cars/vinfast_minio_green.webp",
-   "width": 990,
-   "height": 594,
-   "bytes": 71530,
-   "author": "Newone",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Newone-GreenSM_VinFast_Minio_Green_03_(cropped).jpg"
-  },
   "vinfast_nerio_green": {
    "make": "VinFast",
    "model": "Nerio Green",
    "file": "cars/vinfast_nerio_green.webp",
-   "width": 990,
-   "height": 612,
-   "bytes": 125824,
-   "author": "Baoothersks",
+   "width": 806,
+   "height": 367,
+   "bytes": 39898,
+   "author": "Newone",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:VF_e34_Future_Blue_(2)_(cropped).jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:Newone_-_white_electric_Suv_VinFast_VF_e34_009.jpg"
   },
   "vinfast_vf_3": {
    "make": "VinFast",
@@ -1130,22 +1108,22 @@
    "model": "VF 5",
    "file": "cars/vinfast_vf_5.webp",
    "width": 990,
-   "height": 663,
-   "bytes": 94270,
-   "author": "Ethan Llamas",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2024_VinFast_VF5,_front_left,_06-14-2024.jpg"
+   "height": 516,
+   "bytes": 55634,
+   "author": "Bún bòa",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF5.jpg"
   },
   "vinfast_vf_6": {
    "make": "VinFast",
    "model": "VF 6",
    "file": "cars/vinfast_vf_6.webp",
    "width": 990,
-   "height": 545,
-   "bytes": 93120,
-   "author": "Alexander Migl",
-   "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_DSC_8576.jpg"
+   "height": 443,
+   "bytes": 82010,
+   "author": "© M 93",
+   "license": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_%E2%80%93_f_18112022.jpg"
   },
   "vinfast_vf_7": {
    "make": "VinFast",

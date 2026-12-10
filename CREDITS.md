@@ -7,8 +7,8 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | BYD Atto 3 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BYD_Atto_3_1X7A6495.jpg) |
 | BYD Dolphin | Tokumeigakarinoaoshima | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BYD_DOLPHIN_(ZAA-EM2EXSF)_front.jpg) |
 | BYD M6 | Alex Neman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_BYD_M6_(front),_Citraland,_West_Surabaya.jpg) |
-| BYD Seal | Mateusmatsuda | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BYD_SEAL_20241013.jpg) |
-| BYD Sealion 6 | Raf24~commonswiki | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BYD_SEAL_U,_Warsaw_(front).jpg) |
+| BYD Seal | Evnerd | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BYD_Seal_2023010701.jpg) |
+| BYD Sealion 6 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:BYD_Seal_U_DM-i_DSC_9307.jpg) |
 | Ford Everest | Josh Zafra | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ford_Everest_Limited_2023_Aluminum_Metallic.jpg) |
 | Ford Explorer | Mr.choppers | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Ford_Explorer_XLT_in_Oxford_White,_front_left.jpg) |
 | Ford Ranger | Harvey Bold | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Ford_Ranger_Wildtrak_X_EcoBlue_4x4_-_1996cc_2.0_(205PS)_Diesel_-_Blue_Lightning_-_02-2025,_Front.jpg) |
@@ -20,7 +20,7 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Haval Jolion | Throwawayacc222 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:2025_Haval_Jolion_white_front.jpg) |
 | Honda Accord | MercurySable99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_LX,_front_left.jpg) |
 | Honda BR-V | Alex Neman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Honda_BR-V_1.5_E_(front).jpg) |
-| Honda CR-V | MercurySable99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Honda_CR-V_EX-L_AWD,_front_right,_11-13-2022.jpg) |
+| Honda CR-V | © M 93 | CC BY-SA 3.0 de | [Commons](https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg) |
 | Honda City | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Honda_City_1.5_RS_in_Platinum_White_Pearl,_front_left.jpg) |
 | Honda Civic | MercurySable99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_LX_Sedan,_front_right,_11-02-2022.jpg) |
 | Honda HR-V | Matti Blume | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_HR-V,_Auto_2024,_Zurich_(PANA0760).jpg) |
@@ -38,17 +38,17 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Isuzu D-Max | LuvsMG481 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Isuzu_D-Max_LS-U_front.jpg) |
 | Isuzu mu-X | Vogue2Voke | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Isuzu_MU-X.jpg) |
 | Kia Carens | Kannada DriveSpark | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Kia_Carens_1.4_Luxury_Plus_(India)_front_view_01.jpg) |
-| Kia Carnival | SsmIntrigue | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LXS,_Front_Left,_05-24-2021.jpg) |
+| Kia Carnival | Damian B Oh | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kia_Carnival_KA4_PE_Snow_White_Pearl_(17).jpg) |
 | Kia K3 | LuvsMG481 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2019_Kia_Cerato_S_hatchback_front.jpg) |
 | Kia K5 | MercurySable99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Kia_K5_GT-Line,_front_left,_09-09-2023.jpg) |
 | Kia Morning | Damian B Oh | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kia_Morning_JA_FL_white_(1)_(cropped).jpg) |
 | Kia Seltos | Benespit | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:0_Kia_Seltos_1.jpg) |
-| Kia Soluto | RL GNZLZ | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kia_Soluto_1.4_EX_2025_(cropped).jpg) |
+| Kia Soluto | Navigator84 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kia_Pegas_01_China_2018-03-12.jpg) |
 | Kia Sonet | Autosdeprimera | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Kia_Sonet_Zenith_(Colombia)_front_view.png) |
 | Kia Sorento | Alexander-93 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Kia_Sorento_(MQ4)_Ditzingen_Mobil_IMG_9803.jpg) |
 | Kia Sportage | Benespit | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kia_Sportage_(NQ5)_in_White,_front_left.jpg) |
 | Lynk & Co 06 | User3204 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Lynk_%26_Co_06_PHEV_(front).jpg) |
-| MG HS | Alexander-93 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:MG_HS_PHEV_(second_generation)_Auto_Zuerich_2024_DSC_6110.jpg) |
+| MG HS | AutoMotoVlog | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2025_MG_HS_Exclusive_(Poland)_front_view.png) |
 | MG MG ZS | Chanokchon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_MG_ZS_1.5X%2B.jpg) |
 | MG MG4 | © M 93 | CC BY-SA 3.0 de | [Commons](https://commons.wikimedia.org/wiki/File:MG4_Electric_%E2%80%93_f_21042025.jpg) |
 | Mazda BT-50 | RL GNZLZ | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Mazda_BT-50_3.0d_Turbo_4x4_(Chile)_front_view.jpg) |
@@ -70,7 +70,7 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Nissan Almera | Automachi | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Nissan_Almera_VLT_Turbo_front_view_(Malaysia)_01.png) |
 | Nissan Kicks | BoxZa Racing Channel | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Nissan_Kicks_e-Power_VL_front_view_(Thailand).png) |
 | Nissan Navara | RL GNZLZ | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Nissan_Navara_2.3d_XE_(Chile)_front_view.jpg) |
-| Omoda & Jaecoo Jaecoo J7 | Calreyn88 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7_2.jpg) |
+| Omoda & Jaecoo Jaecoo J7 | Calreyn88 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7_3.jpg) |
 | Omoda & Jaecoo Omoda C5 | Andra Febrian | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Chery_Omoda_5_Z_(Indonesia)_front_view.jpg) |
 | Peugeot 2008 | Harvey Bold | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Peugeot_2008_GT_Line_EV_-_54kWh_(136PS)_Electric_-_Nimbus_Grey_-_05-2024,_Front.jpg) |
 | Peugeot 3008 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Peugeot_3008_B_1X7A0344.jpg) |
@@ -91,7 +91,7 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Toyota Hilux | EurovisionNim | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Toyota_Hilux_Rogue_2nd_facelift_2020_front.jpg) |
 | Toyota Innova | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Toyota_Zenix_2.0_V_Silver_Metallic.jpg) |
 | Toyota Innova Cross | Andra Febrian | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Toyota_Kijang_Innova_Zenix_V_(Indonesia)_front_view.jpg) |
-| Toyota Land Cruiser | Autosdeprimera | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png) |
+| Toyota Land Cruiser | LuvsMG481 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_J300_VX_front.jpg) |
 | Toyota Land Cruiser Prado | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_TJA250_2.4_Turbo_White_Pearl_Mica_06.jpg) |
 | Toyota Raize | Andra Febrian | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Toyota_Raize_1.0T_GR_Sport_(Indonesia)_front_view_02.jpg) |
 | Toyota Veloz Cross | VulcanSphere | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Toyota_Veloz_1.5_Q_looking_from_front.jpg) |
@@ -99,15 +99,13 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Toyota Wigo | Alex Neman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Toyota_Agya_1.2_G_(front),_Citraland,_West_Surabaya.jpg) |
 | Toyota Yaris Cross | Nathanferdinand | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_S_HEV_GR_(2024-02-21).jpg) |
 | VinFast Fadil | Autovietnam | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_VinFast_Fadil_front_view_(Vietnam).png) |
-| VinFast Herio Green | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_5_in_Vinfast_Blue,_front_left.jpg) |
 | VinFast Limo Green | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_Limo_Green_Limo_Silver_01.jpg) |
-| VinFast Lux A2.0 | Thesupermat | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_LUX_A2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_007.jpg) |
+| VinFast Lux A2.0 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vinfast_Lux_A_2.0,_Paris_Motor_Show_2018,_IMG_0674.jpg) |
 | VinFast Lux SA2.0 | Thesupermat | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg) |
-| VinFast Minio Green | Newone | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Newone-GreenSM_VinFast_Minio_Green_03_(cropped).jpg) |
-| VinFast Nerio Green | Baoothersks | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VF_e34_Future_Blue_(2)_(cropped).jpg) |
+| VinFast Nerio Green | Newone | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Newone_-_white_electric_Suv_VinFast_VF_e34_009.jpg) |
 | VinFast VF 3 | MRWikiTankenTai | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF3_at_Antapani_Wetan.jpg) |
-| VinFast VF 5 | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_VinFast_VF5,_front_left,_06-14-2024.jpg) |
-| VinFast VF 6 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF_6_DSC_8576.jpg) |
+| VinFast VF 5 | Bún bòa | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF5.jpg) |
+| VinFast VF 6 | © M 93 | CC BY-SA 3.0 de | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF_6_%E2%80%93_f_18112022.jpg) |
 | VinFast VF 7 | Newone | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:NewOne_-_VinFast_VF_7_neptune_grey_05.jpg) |
 | VinFast VF 8 | Kevauto | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF8,_front_NYIAS_2022.jpg) |
 | VinFast VF 9 | Mr.choppers | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vinfast_VF9_at_NYIAS_2022,_front_right.jpg) |

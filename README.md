@@ -7,6 +7,6 @@ them: it reads `index.json` and downloads only the picture of the car the driver
 - `cars/<slug>.webp`: the car cut out on a transparent background, 3/4 front view, with a soft contact shadow.
 - Download URL: `https://raw.githubusercontent.com/brmo-challage-2026/car-images/main/cars/<slug>.webp`
 
-112 cars. The photos come from Wikimedia Commons under free licences (CC0, CC BY, CC BY-SA). See
+110 cars. The photos come from Wikimedia Commons under free licences (CC0, CC BY, CC BY-SA). See
 [CREDITS.md](CREDITS.md) for the author and licence of each one. The edited pictures are shared under the same
 licence as their source photo.
