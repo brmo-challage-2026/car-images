@@ -1064,11 +1064,11 @@
    "model": "Lux A2.0",
    "file": "cars/vinfast_lux_a2_0.webp",
    "width": 990,
-   "height": 500,
-   "bytes": 87332,
-   "author": "Alexander Migl",
+   "height": 558,
+   "bytes": 79958,
+   "author": "Baoothersks",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Vinfast_Lux_A_2.0,_Paris_Motor_Show_2018,_IMG_0674.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:VinFast_LUX_A2.0_on_display.jpg"
   },
   "vinfast_lux_sa2_0": {
    "make": "VinFast",

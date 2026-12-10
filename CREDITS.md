@@ -100,7 +100,7 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Toyota Yaris Cross | Nathanferdinand | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Cross_S_HEV_GR_(2024-02-21).jpg) |
 | VinFast Fadil | Autovietnam | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_VinFast_Fadil_front_view_(Vietnam).png) |
 | VinFast Limo Green | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_Limo_Green_Limo_Silver_01.jpg) |
-| VinFast Lux A2.0 | Alexander Migl | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vinfast_Lux_A_2.0,_Paris_Motor_Show_2018,_IMG_0674.jpg) |
+| VinFast Lux A2.0 | Baoothersks | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_LUX_A2.0_on_display.jpg) |
 | VinFast Lux SA2.0 | Thesupermat | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_LUX_SA2.0_-_Mondial_de_l%27Automobile_de_Paris_2018_-_002.jpg) |
 | VinFast Nerio Green | Newone | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Newone_-_white_electric_Suv_VinFast_VF_e34_009.jpg) |
 | VinFast VF 3 | MRWikiTankenTai | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF3_at_Antapani_Wetan.jpg) |
