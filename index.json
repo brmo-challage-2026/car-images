@@ -195,11 +195,11 @@
    "model": "City",
    "file": "cars/honda_city.webp",
    "width": 990,
-   "height": 519,
-   "bytes": 63550,
+   "height": 713,
+   "bytes": 131872,
    "author": "Ethan Llamas",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_City_1.5_RS_in_Platinum_White_Pearl,_front_left.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Honda_City_1.5_S_in_Taffeta_White,_front_left,_06-20-2024.jpg"
   },
   "honda_civic": {
    "make": "Honda",
@@ -690,22 +690,22 @@
    "model": "Xpander Cross",
    "file": "cars/mitsubishi_xpander_cross.webp",
    "width": 990,
-   "height": 501,
-   "bytes": 67352,
-   "author": "Ethan Llamas",
+   "height": 550,
+   "bytes": 112798,
+   "author": "Alex Neman",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Xpander_Cross_2023.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Xpander_Cross_Elite_Limited_Edition,_Pakuwon_Mall,_West_Surabaya.jpg"
   },
   "nissan_almera": {
    "make": "Nissan",
    "model": "Almera",
    "file": "cars/nissan_almera.webp",
    "width": 990,
-   "height": 548,
-   "bytes": 64510,
-   "author": "Automachi",
-   "license": "CC BY 3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2020_Nissan_Almera_VLT_Turbo_front_view_(Malaysia)_01.png"
+   "height": 797,
+   "bytes": 106630,
+   "author": "Captainmorlypogi1959",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nissan_Almera_1.0_VL_N-Sport_2024_(1).jpg"
   },
   "nissan_kicks": {
    "make": "Nissan",
@@ -1130,11 +1130,11 @@
    "model": "VF 7",
    "file": "cars/vinfast_vf_7.webp",
    "width": 990,
-   "height": 564,
-   "bytes": 109920,
-   "author": "Newone",
+   "height": 597,
+   "bytes": 66540,
+   "author": "Kevauto",
    "license": "CC BY-SA 4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:NewOne_-_VinFast_VF_7_neptune_grey_05.jpg"
+   "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF7,_front_NYIAS_2022.jpg"
   },
   "vinfast_vf_8": {
    "make": "VinFast",

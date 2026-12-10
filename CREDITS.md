@@ -21,7 +21,7 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Honda Accord | MercurySable99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_LX,_front_left.jpg) |
 | Honda BR-V | Alex Neman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Honda_BR-V_1.5_E_(front).jpg) |
 | Honda CR-V | © M 93 | CC BY-SA 3.0 de | [Commons](https://commons.wikimedia.org/wiki/File:Honda_CR-V_e-HEV_Elegance_AWD_(VI)_%E2%80%93_f_14072024.jpg) |
-| Honda City | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2023_Honda_City_1.5_RS_in_Platinum_White_Pearl,_front_left.jpg) |
+| Honda City | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Honda_City_1.5_S_in_Taffeta_White,_front_left,_06-20-2024.jpg) |
 | Honda Civic | MercurySable99 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_LX_Sedan,_front_right,_11-02-2022.jpg) |
 | Honda HR-V | Matti Blume | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Honda_HR-V,_Auto_2024,_Zurich_(PANA0760).jpg) |
 | Hyundai Accent | RL GNZLZ from Chile | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hyundai_Accent_Design_2024_(53443284447).jpg) |
@@ -66,8 +66,8 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | Mitsubishi Triton | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Triton_2.4_Athlete_(1).jpg) |
 | Mitsubishi Xforce | Alex Neman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Xforce_Ultimate_(front).jpg) |
 | Mitsubishi Xpander | Andra Febrian | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2021_Mitsubishi_Xpander_Cross_Premium_Package_(Indonesia)_front_view.jpg) |
-| Mitsubishi Xpander Cross | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mitsubishi_Xpander_Cross_2023.jpg) |
-| Nissan Almera | Automachi | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Nissan_Almera_VLT_Turbo_front_view_(Malaysia)_01.png) |
+| Mitsubishi Xpander Cross | Alex Neman | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Xpander_Cross_Elite_Limited_Edition,_Pakuwon_Mall,_West_Surabaya.jpg) |
+| Nissan Almera | Captainmorlypogi1959 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Nissan_Almera_1.0_VL_N-Sport_2024_(1).jpg) |
 | Nissan Kicks | BoxZa Racing Channel | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:2020_Nissan_Kicks_e-Power_VL_front_view_(Thailand).png) |
 | Nissan Navara | RL GNZLZ | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:2022_Nissan_Navara_2.3d_XE_(Chile)_front_view.jpg) |
 | Omoda & Jaecoo Jaecoo J7 | Calreyn88 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_Jaecoo_J7_3.jpg) |
@@ -106,7 +106,7 @@ Every picture is a photo from Wikimedia Commons with its background removed, the
 | VinFast VF 3 | MRWikiTankenTai | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF3_at_Antapani_Wetan.jpg) |
 | VinFast VF 5 | Bún bòa | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF5.jpg) |
 | VinFast VF 6 | © M 93 | CC BY-SA 3.0 de | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF_6_%E2%80%93_f_18112022.jpg) |
-| VinFast VF 7 | Newone | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:NewOne_-_VinFast_VF_7_neptune_grey_05.jpg) |
+| VinFast VF 7 | Kevauto | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF7,_front_NYIAS_2022.jpg) |
 | VinFast VF 8 | Kevauto | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:VinFast_VF8,_front_NYIAS_2022.jpg) |
 | VinFast VF 9 | Mr.choppers | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vinfast_VF9_at_NYIAS_2022,_front_right.jpg) |
 | VinFast VF e34 | Ethan Llamas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2024_VinFast_VFe34,_06-14-2024.jpg) |
